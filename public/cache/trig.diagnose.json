@@ -1,0 +1,67 @@
+{
+ "diagnosis": {
+  "breakStep": 2,
+  "aiBreakStep": 2,
+  "consensus": "agree",
+  "kind": "misconception",
+  "misconceptionId": "sqrt-of-sum",
+  "summary": "Student incorrectly assumed that sin^2 A + cos^2 A = 1 implies cos A = 1 - sin A instead of transposing the term and taking square root.",
+  "studentRule": "sin^2 A + cos^2 A = 1 implies cos A = 1 - sin A",
+  "trial": {
+   "rule": "sin^2 A + cos^2 A = 1 implies cos A = 1 - sin A",
+   "lhs": "sqrt(1 - sin(A)^2)",
+   "rhs": "1 - sin(A)",
+   "vars": [
+    "A"
+   ],
+   "suggested": {
+    "A": 0.6435011
+   }
+  },
+  "whatWentRight": "You correctly started by recalling the fundamental trigonometric identity $\\sin^2 A + \\cos^2 A = 1$.",
+  "marks": {
+   "total": 2,
+   "before": 0.5,
+   "rationale": "Awarded 0.5 mark for stating the correct trigonometric identity in line 1."
+  },
+  "ladder": [
+   "Line 2: Please re-check how you removed the squares from $\\sin^2 A$ and $\\cos^2 A$.",
+   "When you write $\\sin^2 A + \\cos^2 A = 1$, can you take the square root directly on both sides as $\\cos A = 1 - \\sin A$?",
+   "Test your rule with $\\sin A = 3/5$: does $\\sqrt{1 - (3/5)^2}$ equal $1 - 3/5$?",
+   "Example: If $a^2 + b^2 = c^2$, we write $b = \\sqrt{c^2 - a^2}$, not $b = c - a$. Now try your line by keeping the square on $\\cos^2 A$ first.",
+   "cos A = ___"
+  ],
+  "prerequisite": "Square roots do not distribute over addition or subtraction; use $\\cos^2 A = 1 - \\sin^2 A$ before taking roots.",
+  "twin": {
+   "question": "If $\\sin A = 5/13$, find $\\cos A$."
+  }
+ },
+ "engine": {
+  "steps": [
+   {
+    "id": 1,
+    "verdict": "ok",
+    "detail": "Every side evaluates to the same number."
+   },
+   {
+    "id": 2,
+    "verdict": "break",
+    "detail": "The two sides of this line are not equal."
+   },
+   {
+    "id": 3,
+    "verdict": "carried",
+    "detail": "Wrong only because of the earlier slip; follows correctly from your previous line."
+   },
+   {
+    "id": 4,
+    "verdict": "carried",
+    "detail": "Wrong only because of the earlier slip; follows correctly from your previous line."
+   }
+  ],
+  "firstBreak": 2,
+  "checkedCount": 4,
+  "answerKeyOk": true
+ },
+ "sealed": "tNu-zxmDZQAuwoHp5d5dX91ICD2SxaVZ8hIGaUbJRxXa_Evrzo8lSSSM3rO1ilgF5Izph-p11aE0nKkCC4wrPywAbGVPIfU8q8NWUN0K62Sp93u_139XLbPGGTGhKC5TQHbXxTLYcHSkHsdpdljIOCPRDESl7-Nn9O0RKvxqyDrmlhtHpmc4bzlOTDyy1PCSmr9Y4kdCT6j-pwIrLb-51hClANV6H1AichHaQjv2SdcNQ2BjwNUXGARpL8bWl6jO9lZ094gcUw6FbUQbeHLhq8ijUMFy1U_fDHa2oexteFGRzaPW-LYRVbANsxLm6TLd2ajW51fcXE56oP-ro5e0mxGRuzo1P8welmGQF5L92CLqmx8hSkT07Y3W7AGsmrTc0XOIcQHHnX1rH2lcfQZdoa4yqOmvICb6Ijp4U-GOr3dhXg8GVeT84-2BFpX4_Mu-vX2U040I"
+}

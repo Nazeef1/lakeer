@@ -1,0 +1,113 @@
+{
+ "reading": {
+  "question": "Find the nature of roots of x^2 + 2x - 8 = 0 and solve if real.",
+  "questionLatex": "Find the nature of roots of x^2 + 2x - 8 = 0 and solve if real.",
+  "questionClaims": [
+   "x^2 + 2*x - 8 = 0"
+  ],
+  "topic": "Quadratic Equations",
+  "chapter": "Quadratic Equations",
+  "studentFinal": "no real roots",
+  "language": "en",
+  "notes": "Note that the student wrote the quadratic equation 4(1)(-8) which evaluates to -32 instead of +32, but -28 is obtained from 4 - 32. Wait, 4 - (-32) should be 4 + 32 = 36, but the student wrote 4 - 32 = -28. We just transcribe what the student wrote.",
+  "bindings": {
+   "a": "1",
+   "b": "2",
+   "c": "-8",
+   "D": "b^2 - 4*a*c"
+  },
+  "steps": [
+   {
+    "id": 1,
+    "text": "x^2 + 2x - 8 = 0",
+    "latex": "x^2 + 2x - 8 = 0",
+    "math": [
+     "x^2 + 2*x - 8 = 0"
+    ],
+    "legibility": 1,
+    "box": [
+     383,
+     138,
+     414,
+     424
+    ]
+   },
+   {
+    "id": 2,
+    "text": "a = 1, b = 2, c = -8",
+    "latex": "a = 1, b = 2, c = -8",
+    "math": [
+     "a = 1",
+     "b = 2",
+     "c = -8"
+    ],
+    "legibility": 1,
+    "box": [
+     438,
+     143,
+     467,
+     428
+    ]
+   },
+   {
+    "id": 3,
+    "text": "D = b^2 - 4ac = (2)^2 - 4(1)(-8)",
+    "latex": "D = b^2 - 4ac = (2)^2 - 4(1)(-8)",
+    "math": [
+     "D = b^2 - 4*a*c",
+     "D = (2)^2 - 4*(1)*(-8)"
+    ],
+    "legibility": 1,
+    "box": [
+     484,
+     144,
+     529,
+     731
+    ]
+   },
+   {
+    "id": 4,
+    "text": "= 4 - 32",
+    "latex": "= 4 - 32",
+    "math": [
+     "D = 4 - 32"
+    ],
+    "legibility": 1,
+    "box": [
+     542,
+     185,
+     566,
+     344
+    ]
+   },
+   {
+    "id": 5,
+    "text": "= -28",
+    "latex": "= -28",
+    "math": [
+     "D = -28"
+    ],
+    "legibility": 1,
+    "box": [
+     591,
+     183,
+     617,
+     292
+    ]
+   },
+   {
+    "id": 6,
+    "text": "Since D < 0, no real roots.",
+    "latex": "\\text{Since } D < 0, \\text{ no real roots.}",
+    "math": [],
+    "legibility": 1,
+    "box": [
+     632,
+     143,
+     664,
+     606
+    ]
+   }
+  ]
+ }
+}

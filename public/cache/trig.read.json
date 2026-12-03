@@ -1,0 +1,80 @@
+{
+ "reading": {
+  "question": "Q5. If sin A = 3/5, find cos A.",
+  "questionLatex": "Q5. If \\sin A = 3/5, \\text{find } \\cos A.",
+  "questionClaims": [
+   "sin(A) = 3/5"
+  ],
+  "topic": "Trigonometric Identities",
+  "chapter": "Introduction to Trigonometry",
+  "studentFinal": "cos A = 2/5",
+  "language": "English",
+  "notes": "Student forgot the square on sin^2 A in the second step leading to a calculation error in subsequent steps, but transcribed exactly as written without corrections as instructed by prompt rules.",
+  "bindings": {
+   "A": "asin(3/5)",
+   "cos_A": "cos(A)"
+  },
+  "steps": [
+   {
+    "id": 1,
+    "text": "sin^2 A + cos^2 A = 1",
+    "latex": "\\sin^2 A + \\cos^2 A = 1",
+    "math": [
+     "sin(A)^2 + cos(A)^2 = 1"
+    ],
+    "legibility": 1,
+    "box": [
+     354,
+     146,
+     408,
+     498
+    ]
+   },
+   {
+    "id": 2,
+    "text": "cos A = 1 - sin A",
+    "latex": "\\cos A = 1 - \\sin A",
+    "math": [
+     "cos(A) = 1 - sin(A)"
+    ],
+    "legibility": 1,
+    "box": [
+     438,
+     138,
+     485,
+     450
+    ]
+   },
+   {
+    "id": 3,
+    "text": "cos A = 1 - 3/5",
+    "latex": "\\cos A = 1 - 3/5",
+    "math": [
+     "cos(A) = 1 - 3/5"
+    ],
+    "legibility": 1,
+    "box": [
+     518,
+     141,
+     566,
+     452
+    ]
+   },
+   {
+    "id": 4,
+    "text": "cos A = 2/5",
+    "latex": "\\cos A = 2/5",
+    "math": [
+     "cos(A) = 2/5"
+    ],
+    "legibility": 1,
+    "box": [
+     597,
+     141,
+     644,
+     344
+    ]
+   }
+  ]
+ }
+}

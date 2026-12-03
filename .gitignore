@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# example env is safe to commit (no secrets)
+!.env.example
+
+# evaluation output
+eval/transcripts/

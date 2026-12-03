@@ -1,0 +1,99 @@
+{
+ "reading": {
+  "question": "Q7. Solve for x : (x + 2)^2 = 4x + 13",
+  "questionLatex": "Q7. \\text{Solve for } x : (x + 2)^2 = 4x + 13",
+  "questionClaims": [
+   "(x + 2)^2 = 4*x + 13"
+  ],
+  "topic": "Quadratic Equations",
+  "chapter": "Quadratic Equations",
+  "studentFinal": "x = (4 \\pm \\sqrt(52)) / 2",
+  "language": "English",
+  "notes": "Student expanded (x+2)^2 incorrectly as x^2 + 4 instead of x^2 + 4x + 4 in step 2.",
+  "bindings": {
+   "a": "1",
+   "b": "-4",
+   "c": "-9",
+   "D": "b^2 - 4*a*c"
+  },
+  "steps": [
+   {
+    "id": 1,
+    "text": "(x + 2)^2 = 4x + 13",
+    "latex": "(x + 2)^2 = 4x + 13",
+    "math": [
+     "(x + 2)^2 = 4*x + 13"
+    ],
+    "legibility": 1,
+    "box": [
+     354,
+     147,
+     417,
+     499
+    ]
+   },
+   {
+    "id": 2,
+    "text": "x^2 + 4 = 4x + 13",
+    "latex": "x^2 + 4 = 4x + 13",
+    "math": [
+     "x^2 + 4 = 4*x + 13"
+    ],
+    "legibility": 1,
+    "box": [
+     430,
+     138,
+     479,
+     452
+    ]
+   },
+   {
+    "id": 3,
+    "text": "x^2 - 4x - 9 = 0",
+    "latex": "x^2 - 4x - 9 = 0",
+    "math": [
+     "x^2 - 4*x - 9 = 0"
+    ],
+    "legibility": 1,
+    "box": [
+     508,
+     140,
+     561,
+     424
+    ]
+   },
+   {
+    "id": 4,
+    "text": "x = [4 \\pm \\sqrt(16 + 36)] / 2",
+    "latex": "x = \\frac{4 \\pm \\sqrt{16 + 36}}{2}",
+    "math": [
+     "x = (4 + sqrt(16 + 36)) / 2",
+     "x = (4 - sqrt(16 + 36)) / 2"
+    ],
+    "legibility": 1,
+    "box": [
+     581,
+     134,
+     641,
+     609
+    ]
+   },
+   {
+    "id": 5,
+    "text": "x = (4 \\pm \\sqrt(52)) / 2",
+    "latex": "x = \\frac{4 \\pm \\sqrt{52}}{2}",
+    "math": [
+     "x = (4 + sqrt(52)) / 2",
+     "x = (4 - sqrt(52)) / 2"
+    ],
+    "legibility": 1,
+    "box": [
+     654,
+     133,
+     715,
+     496
+    ]
+   }
+  ]
+ }
+}

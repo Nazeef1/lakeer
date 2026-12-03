@@ -6,20 +6,29 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "tsx scripts/engine-test.ts && tsx scripts/check-test.ts",
+    "eval": "tsx scripts/eval.ts",
+    "samples": "node scripts/make-samples.mjs",
+    "cache": "tsx scripts/make-cache.ts"
   },
   "dependencies": {
+    "katex": "^0.19.1",
+    "mathjs": "^15.3.0",
+    "next": "15.5.29",
     "react": "19.1.0",
-    "react-dom": "19.1.0",
-    "next": "15.5.29"
+    "react-dom": "19.1.0"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@eslint/eslintrc": "^3",
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/katex": "^0.16.8",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "15.5.29",
-    "@eslint/eslintrc": "^3"
+    "tsx": "^4.23.15",
+    "typescript": "^5"
   }
 }

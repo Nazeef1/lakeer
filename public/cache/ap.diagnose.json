@@ -1,0 +1,76 @@
+{
+ "diagnosis": {
+  "breakStep": 2,
+  "aiBreakStep": 2,
+  "consensus": "agree",
+  "kind": "misconception",
+  "misconceptionId": "ap-nth-term",
+  "summary": "The student used the incorrect formula a + nd instead of a + (n-1)d.",
+  "studentRule": "a_n = a + n*d",
+  "trial": {
+   "rule": "a_n = a + n*d",
+   "lhs": "a + n*d",
+   "rhs": "a + (n-1)*d",
+   "vars": [
+    "a",
+    "n",
+    "d"
+   ],
+   "suggested": {
+    "a": 7,
+    "n": 2,
+    "d": 4
+   }
+  },
+  "whatWentRight": "You correctly identified the first term 'a' as 7 and the common difference 'd' as 4.",
+  "marks": {
+   "total": 2,
+   "before": 0.5,
+   "rationale": "Awarded 0.5 marks for correctly identifying the first term and common difference."
+  },
+  "ladder": [
+   "Line 2: Please re-check the formula used for the nth term of an AP.",
+   "Does the formula $a + nd$ include the first term correctly for $n=1$?",
+   "Test your rule $a + nd$ with $a=7, n=2, d=4$. Does it give the 2nd term (11)?",
+   "For an AP with $a=2, d=3$, the 3rd term is $2 + (3-1) \\times 3 = 8$. Now try your line.",
+   "a_20 = a + ___ * d"
+  ],
+  "prerequisite": "Understanding that the nth term formula accounts for the number of steps taken from the first term.",
+  "twin": {
+   "question": "Find the 15th term of the AP: 3, 8, 13, ..."
+  }
+ },
+ "engine": {
+  "steps": [
+   {
+    "id": 1,
+    "verdict": "ok",
+    "detail": "Every side evaluates to the same number."
+   },
+   {
+    "id": 2,
+    "verdict": "break",
+    "detail": "The two sides of this line are not equal."
+   },
+   {
+    "id": 3,
+    "verdict": "carried",
+    "detail": "Wrong only because of the earlier slip; follows correctly from your previous line."
+   },
+   {
+    "id": 4,
+    "verdict": "carried",
+    "detail": "Wrong only because of the earlier slip; follows correctly from your previous line."
+   },
+   {
+    "id": 5,
+    "verdict": "carried",
+    "detail": "Wrong only because of the earlier slip; follows correctly from your previous line."
+   }
+  ],
+  "firstBreak": 2,
+  "checkedCount": 5,
+  "answerKeyOk": true
+ },
+ "sealed": "QrVLsvFtIF0DNaxqU8tY9iqK1ROh5usVtyarZ9HTwIc24TGQkHUci-HQeceUjbQaFC8hDJlEV5oRZ4A0hfN8vS49BXz7MvKripYdaCdW3YoZkOe7DXi_VjcfWhMoX2a-fD0EKTzBkEurS42NzI163WnChglV2pOzuHElI5ppfXaZTEUEedl_EJD9nsWC5JsnRhwRMWwhUznmNU8Fm1fSf8i92CT2N3yXV0qHPvExkM1j4hHWcG4JF-y3tJUSP798xUF67wolZ8B2lKuI7YKf2ETDhouM6qjyvlR_nsILQdcxtY_Rn-CXMQbspQzyd7moBFczJcgcG6CK-4wX1n0qHpYRhXJ7cAVyzs972ZFOLNs0iCqew0cYaj-I2VOGC0jpamwf_UhP7FwHJA9XCcODJYG7nGIXs_RpepUuuEsL7WcvIrzIGOzm_GQKHJZmRiZocvu0K-DXus6c0Ojz6cvD2pOr"
+}

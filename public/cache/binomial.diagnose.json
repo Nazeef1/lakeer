@@ -1,0 +1,74 @@
+{
+ "diagnosis": {
+  "breakStep": 2,
+  "aiBreakStep": 2,
+  "consensus": "agree",
+  "kind": "misconception",
+  "misconceptionId": "binomial-square",
+  "summary": "The student expanded $(x+2)^2$ as $x^2+4$, forgetting the $2ab$ term.",
+  "studentRule": "(a+b)^2 = a^2 + b^2",
+  "trial": {
+   "rule": "(a+b)^2 = a^2 + b^2",
+   "lhs": "(a+b)^2",
+   "rhs": "a^2 + b^2",
+   "vars": [
+    "a",
+    "b"
+   ],
+   "suggested": {
+    "a": 2,
+    "b": 3
+   }
+  },
+  "whatWentRight": "You correctly applied the quadratic formula to solve the equation you derived in line 3.",
+  "marks": {
+   "total": 3,
+   "before": 1,
+   "rationale": "1 mark for correctly applying the quadratic formula to the equation derived in line 3, despite the initial expansion error."
+  },
+  "ladder": [
+   "Look at line 2. Re-check how you expanded $(x+2)^2$.",
+   "Does $(x+2)^2$ really equal $x^2 + 4$, or is a term missing?",
+   "If $x=1$, $(1+2)^2$ is $9$. But $1^2 + 4$ is $5$. Can you find the missing part?",
+   "To expand $(y+5)^2$, we use $y^2 + 2(y)(5) + 5^2 = y^2 + 10y + 25$. Now try expanding $(x+2)^2$.",
+   "$(x+2)^2 = x^2 + ___ + 4$"
+  ],
+  "prerequisite": "Expanding $(a+b)^2$ using the identity $a^2 + 2ab + b^2$.",
+  "twin": {
+   "question": "Solve for x: $(x + 3)^2 = 6x + 25$"
+  }
+ },
+ "engine": {
+  "steps": [
+   {
+    "id": 1,
+    "verdict": "ok",
+    "detail": "Same solutions as the question (x = -3, 3)."
+   },
+   {
+    "id": 2,
+    "verdict": "break",
+    "detail": "This line has solutions {-1.606, 5.606}, the line before had {-3, 3}."
+   },
+   {
+    "id": 3,
+    "verdict": "carried",
+    "detail": "Correct algebra, but it inherits the earlier slip."
+   },
+   {
+    "id": 4,
+    "verdict": "carried",
+    "detail": "Correct algebra, but it inherits the earlier slip."
+   },
+   {
+    "id": 5,
+    "verdict": "carried",
+    "detail": "Correct algebra, but it inherits the earlier slip."
+   }
+  ],
+  "firstBreak": 2,
+  "checkedCount": 5,
+  "answerKeyOk": true
+ },
+ "sealed": "gKpfqfPdFzW2wiR3JuxP_oCtQSWFjkU6iAG6NkRT_5Z_lv6py25rxJ6G3KLYPqQJE6KyXBPHyKCabXS-nMKxBnOIhAcNpKAFilAPZcKSYbGW_lV_H-pM3BlMO52Epw76jzzYzoYHFLzLh7ilqLk9O2jqmkzWa4wgzboKcv2mYNiw0GK6HcFw2iA7y7M6NHJ3N0XCCjLDfZ39fQHYuRi69nX6ldq08vHp5WRjoywA_KnP5FeQ_fa2TH_TP4svi92pY2EFW2CMmJIZRrEAQrZwz4sg2v7UI__RVyW-wEqWAXhcHN1Jqakn77yhRAJd0G90gu1kV7J5eNRVTMdmjSe-aV9n3n9ShIEw4QJC7ksppgJ0AA9x718mRKhJHK3BeqVpBuGL4DH34TskqC_L3M0Fs-wDrBZ7qkKs896e"
+}

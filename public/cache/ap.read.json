@@ -1,0 +1,98 @@
+{
+ "reading": {
+  "question": "Q2. Find the 20th term of the AP: 7, 11, 15, ...",
+  "questionLatex": "Q2. \\text{Find the 20th term of the AP: } 7, 11, 15, \\dots",
+  "questionClaims": [],
+  "topic": "Arithmetic Progressions",
+  "chapter": "Arithmetic Progressions",
+  "studentFinal": "87",
+  "language": "English",
+  "notes": "The student used the incorrect formula a_n = a + nd instead of a_n = a + (n-1)d.",
+  "bindings": {
+   "a": "7",
+   "d": "4",
+   "n": "20",
+   "a_20": "a + (n - 1) * d"
+  },
+  "steps": [
+   {
+    "id": 1,
+    "text": "a = 7, d = 11 - 7 = 4",
+    "latex": "a = 7, d = 11 - 7 = 4",
+    "math": [
+     "a = 7",
+     "d = 11 - 7",
+     "d = 4"
+    ],
+    "legibility": 1,
+    "box": [
+     370,
+     135,
+     425,
+     525
+    ]
+   },
+   {
+    "id": 2,
+    "text": "a_20 = a + nd",
+    "latex": "a_{20} = a + nd",
+    "math": [
+     "a_20 = a + n*d"
+    ],
+    "legibility": 1,
+    "box": [
+     455,
+     135,
+     510,
+     370
+    ]
+   },
+   {
+    "id": 3,
+    "text": "= 7 + 20 x 4",
+    "latex": "= 7 + 20 \\times 4",
+    "math": [
+     "a_20 = 7 + 20 * 4"
+    ],
+    "legibility": 1,
+    "box": [
+     520,
+     185,
+     575,
+     455
+    ]
+   },
+   {
+    "id": 4,
+    "text": "= 7 + 80 = 87",
+    "latex": "= 7 + 80 = 87",
+    "math": [
+     "a_20 = 7 + 80",
+     "a_20 = 87"
+    ],
+    "legibility": 1,
+    "box": [
+     595,
+     185,
+     650,
+     470
+    ]
+   },
+   {
+    "id": 5,
+    "text": "20th term = 87",
+    "latex": "20\\text{th term} = 87",
+    "math": [
+     "a_20 = 87"
+    ],
+    "legibility": 1,
+    "box": [
+     665,
+     140,
+     720,
+     465
+    ]
+   }
+  ]
+ }
+}
