@@ -23,5 +23,6 @@ const post = async (p: string, body: unknown) => {
   console.log("rule:", g.studentRule, "| trial:", JSON.stringify(g.trial));
   console.log("engine:", d.engine.steps.map((s: { id: number; verdict: string }) => `${s.id}:${s.verdict}`).join(" "), "keyOk:", d.engine.answerKeyOk);
   g.ladder.forEach((h: string, i: number) => console.log(`  rung${i + 1}: ${h}`));
-  fs.writeFileSync(file + ".result.json", JSON.stringify({ reading, ...d }, null, 1));
+  fs.mkdirSync("eval/try", { recursive: true });
+  fs.writeFileSync(`eval/try/${file.split(/[\/]/).pop()}.json`, JSON.stringify({ reading, ...d }, null, 1));
 })().catch((e) => { console.error(e.message); process.exit(1); });
