@@ -4,7 +4,7 @@
 
 Lakeer is an AI maths tutor for Class 10 students. A student uploads a photo of a question and their handwritten attempt. Lakeer reads it, **circles the exact line where the reasoning first went wrong on the student's own photo**, works out *which rule the student silently believed*, and coaches them to repair that line themselves. It never prints the solution.
 
-- **Live demo:** _add your Vercel URL here_
+- **Live demo:** https://lakeer-gold.vercel.app
 - **Demo video (≤ 5 min):** _add your video link here_
 
 ![Workbench: the broken line circled on the student's own page, the tutor, and the tutor's reasoning](docs/workbench.jpg)
