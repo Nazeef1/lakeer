@@ -27,6 +27,8 @@ export async function POST(req: Request) {
       system: READ_SYSTEM,
       schema: READ_SCHEMA,
       temperature: 0.1,
+      thinking: "low",      // transcription is perception, not reasoning: much faster
+      timeoutMs: 26_000,
       contents: [{
         role: "user",
         parts: [

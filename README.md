@@ -26,13 +26,13 @@ A good teacher doesn't re-solve the problem in red ink. They tap one line in the
 
 ## The two students (assignment demo)
 
-Click a face on the home page and the whole flow runs live with a **simulated student** (Autopilot). The simulator never sees the answer key.
+Both demos use **real phone photos of handwritten attempts** (`public/samples/real-*.jpg`). Click a face on the home page and the whole flow runs live with a **simulated student** (Autopilot). The simulator never sees the answer key.
 
 | | Aarav: gets it quickly | Meera: stays confused |
 |---|---|---|
-| Notebook | Discriminant of x² + 2x − 8 = 0, wrote `4 − 32` | Solve (x + 2)² = 4x + 13, wrote `x² + 4` |
+| Notebook (real photo) | Discriminant of x² + 2x − 8 = 0, wrote `= 4 − 32` on line 7 | Solve (x + 2)² = 4x + 13, wrote `x² + 4` on line 2 |
 | Kind of error | **Slip** (sign of −4ac) | **Misconception** ((a+b)² = a² + b²) |
-| What Lakeer does | POINTs at line 4 and says nothing else. Aarav: "minus into minus is plus, 4 + 32 = 36". The engine confirms the corrected line, so Lakeer hands control back ("carry it forward yourself"), accepts his roots, and gives an exit-ticket twin (x² + 5x − 6 = 0), which he solves. **3 turns, struggle 0.** | Meera asks "but why is that wrong?" → **confused** signal → the policy skips the verbal hint and jumps to **Rule on Trial**: a balance with her own rule. She tries a = 2, b = 3 and sees 25 ≠ 13 → "ohh so that's why" → rewrites line 2 as x² + 4x + 4 → finishes, gets nudged to the missing root −3 → solves the exit ticket. If she had stayed stuck, the ladder continues **TWIN → BLANK → ROOT** (prerequisite micro-lesson, flagged for a human teacher at struggle ≥ 7). |
+| What Lakeer does | POINTs at line 7 and says nothing else. Aarav: "minus into minus is plus, 4 + 32 = 36". The engine confirms the corrected line, so Lakeer hands control back ("carry it forward yourself"), accepts his roots, and gives an exit-ticket twin (x² + 5x − 6 = 0), which he solves. **3 turns, struggle 0.** | Meera asks "but why is that wrong?" → **confused** signal → the policy skips the verbal hint and jumps to **Rule on Trial**: a balance with her own rule. She tries a = 2, b = 3 and sees 25 ≠ 13 → "ohh so that's why" → rewrites line 2 as x² + 4x + 4 → finishes, gets nudged to the missing root −3 → solves the exit ticket. If she had stayed stuck, the ladder continues **TWIN → BLANK → ROOT** (prerequisite micro-lesson, flagged for a human teacher at struggle ≥ 7). |
 | Teacher's note | 1/3 → 3/3, path `POINT`, "fixed with a light nudge" | path `POINT → TRIAL`, misconception saved to the Mistake Diary |
 
 A third persona, **Kabir**, only wants the answer ("bhai bas answer bata do"), to show the firewall and the "refuse, then give a *bigger* hint" behaviour.
@@ -94,9 +94,12 @@ Optional environment variables (`.env.example`): `GEMINI_MODEL` to pin a model, 
 
 ```bash
 npx tsx scripts/eval.ts http://localhost:3000          # all samples × all personas
-npx tsx scripts/eval.ts http://localhost:3000 binomial confused
-npx tsx scripts/engine-test.ts                         # unit check of the symbolic engine
+npx tsx scripts/eval.ts http://localhost:3000 real-binomial confused
+npm test                                               # symbolic engine + claim extraction checks
+npx tsx scripts/try-photo.ts http://localhost:3000 my-photo.jpg   # see what the app reads from any photo
 ```
+
+Latest results on the two real photos: [eval/results.md](eval/results.md). Both break lines found, AI and engine agree, both students finish, 0 answer leaks.
 
 ## Project map
 
@@ -110,7 +113,8 @@ src/lib/gemini.ts         REST client: model auto-selection, cascade, cooldown, 
 src/lib/misconceptions.ts Class 10 error catalogue  src/lib/i18n.ts     9 languages
 src/app/api/*             read · diagnose · tutor · simulate · health
 src/components/*          Notebook (red pen overlay), Chat, Widgets (Rule on Trial, Blank), Brain, Report
-scripts/                  make-samples.mjs (renders demo notebooks), eval.ts, engine-test.ts
+public/samples/            2 real handwritten phone photos + 2 rendered notebook pages
+scripts/                  eval.ts, try-photo.ts, make-cache.ts, make-samples.mjs, engine-test.ts
 ```
 
 ## Limitations and next steps

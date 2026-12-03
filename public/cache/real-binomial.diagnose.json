@@ -1,0 +1,69 @@
+{
+ "diagnosis": {
+  "breakStep": 2,
+  "aiBreakStep": 2,
+  "consensus": "agree",
+  "kind": "misconception",
+  "misconceptionId": "binomial-square",
+  "summary": "Student used the binomial square misconception (a+b)^2 = a^2 + b^2 in line 2.",
+  "studentRule": "(a+b)^2 = a^2 + b^2",
+  "trial": {
+   "rule": "(a+b)^2 = a^2 + b^2",
+   "lhs": "(a+b)^2",
+   "rhs": "a^2+b^2",
+   "vars": [
+    "a",
+    "b"
+   ],
+   "suggested": {
+    "a": 2,
+    "b": 3
+   }
+  },
+  "whatWentRight": "You correctly transcribed the starting equation in line 1.",
+  "marks": {
+   "total": 3,
+   "before": 1,
+   "rationale": "Awarded 1 mark for starting with the correct equation; expansion in line 2 is incorrect."
+  },
+  "ladder": [
+   "Look at line 2 and check how you expanded $(x+2)^2$.",
+   "Did you forget the middle term when opening the square of a binomial?",
+   "Test your rule with $a=2$ and $b=3$: $(a+b)^2$ is not the same as $a^2+b^2$.",
+   "Example: $(x+1)^2 = x^2 + 2x + 1$, now try your line.",
+   "x^2 ___ + 4 = 4x + 13"
+  ],
+  "prerequisite": "Expanding a binomial square requires three terms: $(a+b)^2 = a^2 + 2ab + b^2$.",
+  "twin": {
+   "question": "Solve (x + 3)^2 = 6x + 16"
+  }
+ },
+ "engine": {
+  "steps": [
+   {
+    "id": 1,
+    "verdict": "ok",
+    "detail": "Same solutions as the question (x = -3, 3)."
+   },
+   {
+    "id": 2,
+    "verdict": "break",
+    "detail": "This line has solutions {-1.606, 5.606}, the line before had {-3, 3}."
+   },
+   {
+    "id": 3,
+    "verdict": "carried",
+    "detail": "Correct algebra, but it inherits the earlier slip."
+   },
+   {
+    "id": 4,
+    "verdict": "carried",
+    "detail": "Correct algebra, but it inherits the earlier slip."
+   }
+  ],
+  "firstBreak": 2,
+  "checkedCount": 4,
+  "answerKeyOk": true
+ },
+ "sealed": "EzlXkyOkrnS8b5NHIZIoVgBG2XRwLQsPmuT0txjjckINq929amdX7tryt0DILxCzmiRZu2okwcRwMY1ZqTGAMdQex0L7axrwc5nYWpSFBIQt2ACvHRjpFuRhXgTrHPZ6VZfh61ej_ynpx0alLr6ycNn14SHOLBzwkH29qj47RCRL8dPQnGitRKdJ2agEPPNsWPjGFw8MaTHfwFcic9e9pa4HBprNxvovQKqQRglNycInhzF7CF7iSU3K53eTVN_GSa6aq-Xmpw_MnUkDjhD0yJELcRNLxpxle2K0H6NhRVU76npH27XQeDrj_CNUYIrsTpCA-_vW9lC0edy0n0swcB6mYjWbEU6gkg9yLeJmJJj_mhT4BQ"
+}

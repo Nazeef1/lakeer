@@ -16,13 +16,14 @@ import type { BrainEvent, ChatMsg, Diagnosis, EngineReport, Reading, TutorState,
 
 type View = "home" | "read" | "bench" | "report" | "diary" | "how";
 
+// Two real phone photos of handwritten attempts + two rendered notebook pages.
 const SAMPLES = [
-  { id: "discriminant", title: "Nature of roots", sub: "Quadratic Equations · Aarav", color: "var(--mint)", icon: "x²" },
-  { id: "binomial", title: "(x + 2)² = 4x + 13", sub: "Quadratic Equations · Meera", color: "var(--pink)", icon: "( )²" },
-  { id: "ap", title: "20th term of an AP", sub: "Arithmetic Progressions · Kabir", color: "var(--orange)", icon: "aₙ" },
-  { id: "trig", title: "sin A = 3/5, find cos A", sub: "Trigonometry · Zoya", color: "var(--lavender)", icon: "θ" },
+  { id: "real-discriminant", file: "real-discriminant.jpg", title: "Nature of roots", sub: "Real photo · Quadratic Equations", real: true },
+  { id: "real-binomial", file: "real-binomial.jpg", title: "(x + 2)² = 4x + 13", sub: "Real photo · Quadratic Equations", real: true },
+  { id: "ap", file: "ap.png", title: "20th term of an AP", sub: "Arithmetic Progressions · Kabir", real: false },
+  { id: "trig", file: "trig.png", title: "sin A = 3/5, find cos A", sub: "Trigonometry · Zoya", real: false },
 ];
-const DEMO_FOR: Record<string, string> = { quick: "discriminant", confused: "binomial", hunter: "ap" };
+const DEMO_FOR: Record<string, string> = { quick: "real-discriminant", confused: "real-binomial", hunter: "ap" };
 
 interface Health { ok: boolean; model: string | null; serverKey?: boolean }
 
@@ -120,7 +121,8 @@ export default function Home() {
   const pickSample = async (id: string, persona: string | null = null) => {
     reset();
     if (persona) setDemo(persona);
-    const dataUrl = await prepareImage(`/samples/${id}.png`, 1400);
+    const file = SAMPLES.find((x) => x.id === id)?.file ?? `${id}.png`;
+    const dataUrl = await prepareImage(`/samples/${file}`, 1400);
     startRead(dataUrl, id);
   };
 
@@ -357,8 +359,8 @@ export default function Home() {
                       {SAMPLES.map((s) => (
                         <button key={s.id} className="sample" onClick={() => pickSample(s.id)}>
                           {/* eslint-disable-next-line @next/next/no-img-element */}
-                          <img src={`/samples/${s.id}.png`} alt="" />
-                          <div><b>{s.title}</b><span>{s.sub}</span></div>
+                          <img src={`/samples/${s.file}`} alt="" />
+                          <div><b>{s.title}</b><span>{s.sub}</span>{s.real && <span className="tag mint" style={{ marginTop: 4, display: "inline-flex" }}>handwritten</span>}</div>
                         </button>
                       ))}
                     </div>

@@ -1,0 +1,94 @@
+{
+ "diagnosis": {
+  "breakStep": 7,
+  "aiBreakStep": 7,
+  "consensus": "agree",
+  "kind": "misconception",
+  "misconceptionId": "discriminant-sign",
+  "summary": "Student made a sign error while computing −4ac when c was negative.",
+  "studentRule": "-4*a*c for a=1, c=-8 becomes -32 instead of +32",
+  "trial": {
+   "rule": "-4*a*c when c is negative",
+   "lhs": "-4*a*c",
+   "rhs": "-abs(4*a*c)",
+   "vars": [
+    "a",
+    "c"
+   ],
+   "suggested": {
+    "a": 1,
+    "c": -8
+   }
+  },
+  "whatWentRight": "You correctly identified the values of $a$, $b$, and $c$ and substituted them into the discriminant formula.",
+  "marks": {
+   "total": 3,
+   "before": 1,
+   "rationale": "Awarded 1 mark for correct coefficient identification and discriminant formula setup."
+  },
+  "ladder": [
+   "Line 7: Please check how you multiplied $-4(1)(-8)$.",
+   "What is the product of a negative number and a negative number?",
+   "Test your rule with $-4 \\times a \\times c$ where $a = 1$ and $c = -8$.",
+   "Example: $-3 \\times (-5) = +15$. Now try your line: $-4 \\times 1 \\times (-8) = ?$?",
+   "D = 4 ___ 32"
+  ],
+  "prerequisite": "Multiplying two negative integers gives a positive product.",
+  "twin": {
+   "question": "Find the nature of roots of $x^2 + 5x - 6 = 0$."
+  }
+ },
+ "engine": {
+  "steps": [
+   {
+    "id": 1,
+    "verdict": "ok",
+    "detail": "Same solutions as the question (x = -4, 2)."
+   },
+   {
+    "id": 2,
+    "verdict": "ok",
+    "detail": "Every side evaluates to the same number."
+   },
+   {
+    "id": 3,
+    "verdict": "ok",
+    "detail": "Every side evaluates to the same number."
+   },
+   {
+    "id": 4,
+    "verdict": "ok",
+    "detail": "Every side evaluates to the same number."
+   },
+   {
+    "id": 5,
+    "verdict": "ok",
+    "detail": "Every side evaluates to the same number."
+   },
+   {
+    "id": 6,
+    "verdict": "ok",
+    "detail": "Every side evaluates to the same number."
+   },
+   {
+    "id": 7,
+    "verdict": "break",
+    "detail": "The two sides of this line are not equal."
+   },
+   {
+    "id": 8,
+    "verdict": "carried",
+    "detail": "Wrong only because of the earlier slip; follows correctly from your previous line."
+   },
+   {
+    "id": 9,
+    "verdict": "unchecked",
+    "detail": "Prose or a form the engine doesn't check."
+   }
+  ],
+  "firstBreak": 7,
+  "checkedCount": 8,
+  "answerKeyOk": true
+ },
+ "sealed": "ttmZLmQcKMzrhElp4Y-fi-kBg5ec_9qsUrMHyzRNn5gU9zchelMKH0jXV2zCOYBOL5Rtt1NBlMVaAKtlJ3q3QOAa-kXwfxZpiI__bu6Vc-B0TTPyaKejUWngq187LNQrIXHvAfMirSdW7hxL0TNSGbjSpbU0CmJHvAIFIA4xFZNSb0peJ4Usng65BkCcYw-BVgFRd4j3l3DnAqORwQhHdbuxvj73WegbDi_f0FHGs6hxBo_BqoarAC7q9q9ybbv7nywCT0Pewn19OuXEgz-HMIQyPkQpt15DKJZ4xKyQ6A3UFV1O4txj1xS1JRFwAES3Y0-WMJ5QqcxXjSEvBxzKr8hemvgBJUxW88X5txt5yv-Dd5FfOyTEvSKvNA-gYcv63qESs4EDEJ_1lnN7KMOveA0ajdNqG0xYmwGOBYvJRSOZgbFRpq16dXzBzQcNTqGHBvytSD96dqFPFIAfGD5aw1Qh3QI8n66W1vDdH5qeZ9vAh_MeCMI2aqTo79tU4-rZCQNKZEgt4WRHpzKg1HxM4I3VVgagzWjC2Xand2BG-1diUNCbmKmhy8JMNwqeLDrdiho6grNHUEBM9oX0tuNMq95Q"
+}

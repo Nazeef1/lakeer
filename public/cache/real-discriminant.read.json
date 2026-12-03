@@ -1,0 +1,155 @@
+{
+ "reading": {
+  "question": "Find the nature of roots of x^2 + 2x - 8 = 0 and solve if real.",
+  "questionLatex": "Find the nature of roots of x^2 + 2x - 8 = 0 and solve if real.",
+  "questionClaims": [
+   "x^2 + 2*x - 8 = 0"
+  ],
+  "topic": "Quadratic Equations",
+  "chapter": "Quadratic Equations",
+  "studentFinal": "no real roots",
+  "language": "English",
+  "notes": "Student wrote D = b^2 - 4ac and correctly evaluated it as -28, concluding no real roots. Note that there is a minor correction on 'b = 2' where a previous mark was crossed.",
+  "bindings": {
+   "a": "1",
+   "b": "2",
+   "c": "-8",
+   "D": "b^2 - 4*a*c"
+  },
+  "steps": [
+   {
+    "id": 1,
+    "text": "A: x^2 + 2x - 8 = 0",
+    "latex": "A: x^2 + 2x - 8 = 0",
+    "math": [
+     "x^2 + 2*x - 8 = 0"
+    ],
+    "legibility": 0.98,
+    "box": [
+     268,
+     91,
+     342,
+     528
+    ]
+   },
+   {
+    "id": 2,
+    "text": "a = 1",
+    "latex": "a = 1",
+    "math": [
+     "a = 1"
+    ],
+    "legibility": 0.98,
+    "box": [
+     379,
+     160,
+     408,
+     280
+    ]
+   },
+   {
+    "id": 3,
+    "text": "b = 2",
+    "latex": "b = 2",
+    "math": [
+     "b = 2"
+    ],
+    "legibility": 0.95,
+    "box": [
+     406,
+     163,
+     441,
+     316
+    ]
+   },
+   {
+    "id": 4,
+    "text": "c = -8",
+    "latex": "c = -8",
+    "math": [
+     "c = -8"
+    ],
+    "legibility": 0.98,
+    "box": [
+     444,
+     163,
+     473,
+     322
+    ]
+   },
+   {
+    "id": 5,
+    "text": "D = b^2 - 4ac",
+    "latex": "D = b^2 - 4ac",
+    "math": [
+     "D = b^2 - 4*a*c"
+    ],
+    "legibility": 0.98,
+    "box": [
+     518,
+     165,
+     550,
+     433
+    ]
+   },
+   {
+    "id": 6,
+    "text": "= 2^2 - 4(1)(-8)",
+    "latex": "= 2^2 - 4(1)(-8)",
+    "math": [
+     "D = 2^2 - 4*1*(-8)"
+    ],
+    "legibility": 0.98,
+    "box": [
+     549,
+     210,
+     581,
+     539
+    ]
+   },
+   {
+    "id": 7,
+    "text": "= 4 - 32",
+    "latex": "= 4 - 32",
+    "math": [
+     "D = 4 - 32"
+    ],
+    "legibility": 0.98,
+    "box": [
+     584,
+     209,
+     616,
+     403
+    ]
+   },
+   {
+    "id": 8,
+    "text": "= -28",
+    "latex": "= -28",
+    "math": [
+     "D = -28"
+    ],
+    "legibility": 0.98,
+    "box": [
+     617,
+     210,
+     654,
+     391
+    ]
+   },
+   {
+    "id": 9,
+    "text": "Since D < 0, no real roots",
+    "latex": "\\text{Since } D < 0 \\text{, no real roots}",
+    "math": [],
+    "legibility": 0.97,
+    "box": [
+     685,
+     78,
+     729,
+     741
+    ]
+   }
+  ]
+ }
+}

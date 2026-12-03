@@ -19,9 +19,10 @@ const post = async (p: string, body: unknown) => {
 
 (async () => {
   fs.mkdirSync("public/cache", { recursive: true });
-  for (const id of (process.argv[3] || "discriminant,binomial,ap,trig").split(",")) {
-    const img = fs.readFileSync(`public/samples/${id}.png`).toString("base64");
-    const read = await post("/api/read", { image: `data:image/png;base64,${img}` });
+  for (const id of (process.argv[3] || "real-discriminant,real-binomial,ap,trig").split(",")) {
+    const file = fs.readdirSync("public/samples").find((f) => f.startsWith(id + "."))!;
+    const img = fs.readFileSync(`public/samples/${file}`).toString("base64");
+    const read = await post("/api/read", { image: `data:image/${file.endsWith(".png") ? "png" : "jpeg"};base64,${img}` });
     fs.writeFileSync(`public/cache/${id}.read.json`, JSON.stringify({ reading: read.reading }, null, 1));
     const d = await post("/api/diagnose", { reading: read.reading, lang: "en", memory: [] });
     const resealed = seal(unseal(d.sealed), SAMPLE_SECRET);

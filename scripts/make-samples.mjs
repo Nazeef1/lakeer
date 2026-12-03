@@ -62,31 +62,6 @@ function page({ file, seed, owner, date, q, lines, ink = "#1d3a8f", tilt = -1.2 
 }
 
 page({
-  file: "discriminant.png", seed: 11, owner: "Aarav  -  X B", date: "02/12",
-  q: ["Q4. Find the nature of roots of", "x^2 + 2x - 8 = 0 and solve if real."],
-  lines: [
-    { t: "x^2 + 2x - 8 = 0" },
-    { t: "a = 1,  b = 2,  c = -8" },
-    { t: "D = b^2 - 4ac = (2)^2 - 4(1)(-8)" },
-    { t: "= 4 - 32", indent: 46 },
-    { t: "= -28", indent: 46 },
-    { t: "Since D < 0, no real roots." },
-  ],
-});
-
-page({
-  file: "binomial.png", seed: 29, owner: "Meera  -  X A", date: "02/12", tilt: 0.9,
-  q: ["Q7. Solve for x :", "(x + 2)^2 = 4x + 13"],
-  lines: [
-    { t: "(x + 2)^2 = 4x + 13" },
-    { t: "x^2 + 4 = 4x + 13" },
-    { t: "x^2 - 4x - 9 = 0" },
-    { t: "x = [4 ± √(16 + 36)] / 2" },
-    { t: "x = (4 ± √52) / 2" },
-  ],
-});
-
-page({
   file: "ap.png", seed: 47, owner: "Kabir  -  X C", date: "03/12", tilt: -0.6, ink: "#20306e",
   q: ["Q2. Find the 20th term of the AP:", "7, 11, 15, ..."],
   lines: [

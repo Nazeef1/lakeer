@@ -1,15 +1,15 @@
 {
  "reading": {
-  "question": "Q7. Solve for x : (x + 2)^2 = 4x + 13",
-  "questionLatex": "Q7. \\text{Solve for } x : (x + 2)^2 = 4x + 13",
+  "question": "Solve (x + 2)^2 = 4x + 13",
+  "questionLatex": "(x + 2)^2 = 4x + 13",
   "questionClaims": [
    "(x + 2)^2 = 4*x + 13"
   ],
   "topic": "Quadratic Equations",
   "chapter": "Quadratic Equations",
-  "studentFinal": "x = (4 \\pm \\sqrt(52)) / 2",
+  "studentFinal": "x = (4 ± sqrt(52)) / 2",
   "language": "English",
-  "notes": "Student expanded (x+2)^2 incorrectly as x^2 + 4 instead of x^2 + 4x + 4 in step 2.",
+  "notes": "Student made an algebraic expansion mistake in step 2: (x+2)^2 expanded as x^2 + 4 instead of x^2 + 4x + 4, dropping the middle term 4x. Consequently, subsequent steps proceed from the wrong quadratic equation x^2 - 4x - 9 = 0 instead of x^2 - 9 = 0. Transcribed exactly as written including the mistake.",
   "bindings": {
    "a": "1",
    "b": "-4",
@@ -26,10 +26,10 @@
     ],
     "legibility": 1,
     "box": [
-     354,
-     147,
-     417,
-     499
+     256,
+     185,
+     313,
+     664
     ]
    },
    {
@@ -39,12 +39,12 @@
     "math": [
      "x^2 + 4 = 4*x + 13"
     ],
-    "legibility": 1,
+    "legibility": 0.95,
     "box": [
-     430,
-     138,
-     479,
-     452
+     367,
+     196,
+     425,
+     663
     ]
    },
    {
@@ -56,42 +56,26 @@
     ],
     "legibility": 1,
     "box": [
-     508,
-     140,
-     561,
-     424
+     462,
+     174,
+     517,
+     630
     ]
    },
    {
     "id": 4,
-    "text": "x = [4 \\pm \\sqrt(16 + 36)] / 2",
-    "latex": "x = \\frac{4 \\pm \\sqrt{16 + 36}}{2}",
-    "math": [
-     "x = (4 + sqrt(16 + 36)) / 2",
-     "x = (4 - sqrt(16 + 36)) / 2"
-    ],
-    "legibility": 1,
-    "box": [
-     581,
-     134,
-     641,
-     609
-    ]
-   },
-   {
-    "id": 5,
-    "text": "x = (4 \\pm \\sqrt(52)) / 2",
+    "text": "x = (4 ± sqrt(52)) / 2",
     "latex": "x = \\frac{4 \\pm \\sqrt{52}}{2}",
     "math": [
      "x = (4 + sqrt(52)) / 2",
      "x = (4 - sqrt(52)) / 2"
     ],
-    "legibility": 1,
+    "legibility": 0.95,
     "box": [
-     654,
-     133,
-     715,
-     496
+     566,
+     192,
+     642,
+     715
     ]
    }
   ]
